@@ -1,0 +1,17 @@
+fleetsense
+│
+├── .github
+│   └── workflows
+│       └── ci.yml
+│
+├── src
+│   └── fleetsense
+│       └── __init__.py
+│
+├── tests
+│   └── test_sample.py
+│
+├── pyproject.toml
+├── Makefile
+├── README.md
+└── .gitignore
