@@ -1,0 +1,7 @@
+## Week 3: Seasonality & Zone Analysis Anomalies
+
+| Anomaly Detected | Count / Evidence | Impact on Analysis | Handling Decision |
+| :--- | :--- | :--- | :--- |
+| **Out-of-range timestamps** | *[Insert `wrong_year_rows` from Step 1]* rows outside 2024 | Created fake spikes/drops in monthly seasonality trends | Filtered all seasonality queries strictly to `YEAR(tpep_pickup_datetime) = 2024` |
+| **Unknown Taxi Zones** | Zone IDs `264` & `265` (*[Insert `unknown_zone_rows`]* rows) | Showed up as "NV / Outside NYC" in Top 10 zones | Retained in total trip volume, excluded `264` & `265` from named Top/Bottom zone rankings |
+| **Zero/Negative fares & distances** | *[Insert counts from Step 1]* rows with `<= 0` fare/distance | Skewed average fare calculations downward | Excluded `total_amount <= 0` when computing average fare metrics |

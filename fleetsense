@@ -1,0 +1,19 @@
+gh repo clone krishnacharitha1707-cyber/Fleetsense-_forecast
+cd fleetsense
+fleetsense
+│
+├── .github
+│   └── workflows
+│       └── ci.yml
+│
+├── src
+│   └── fleetsense
+│       └── __init__.py
+│
+├── tests
+│   └── test_sample.py
+│
+├── pyproject.toml
+├── Makefile
+├── README.md
+└── .gitignore

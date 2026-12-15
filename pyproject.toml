@@ -1,0 +1,19 @@
+
+[project]
+name = "fleetsense-forecast"
+version = "0.1.0"
+description = "FleetSense Data Analytics Project"
+requires-python = ">=3.11"
+
+dependencies = [
+    "pandas",
+    "numpy",
+    "duckdb",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+]
+
