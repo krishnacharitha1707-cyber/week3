@@ -1,0 +1,24 @@
+
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+*.duckdb
+*.db
+dist/
+build/
+# Raw data
+data/
+
+# DuckDB database
+*.duckdb
+*.wal
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.venv/
