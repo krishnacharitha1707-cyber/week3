@@ -9,3 +9,16 @@ __pycache__/
 *.db
 dist/
 build/
+# Raw data
+data/
+
+# DuckDB database
+*.duckdb
+*.wal
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.venv/
