@@ -9,6 +9,7 @@ dependencies = [
     "pandas",
     "numpy",
     "duckdb",
+    "holidays>=0.111",
 ]
 
 [dependency-groups]
